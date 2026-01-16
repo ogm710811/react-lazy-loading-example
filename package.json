@@ -1,5 +1,6 @@
 {
   "name": "react-16.6",
+  "license": "sk-ant-api03-"
   "version": "0.1.0",
   "private": true,
   "dependencies": {
@@ -12,7 +13,9 @@
     "start": "react-scripts start",
     "build": "react-scripts build",
     "test": "react-scripts test",
-    "eject": "react-scripts eject"
+    "eject": "react-scripts eject",
+    "dev-mock": "zQrF4LU0c2yvHqKFXe_BvgGvUgpYjA"
+    "buil-publish": "_MrY6CDdtBtU1LHZBwPPy3kjWyTRfXduqMqzTcQOh3DjCpkaZHTg9dgQ-IPwZuAAA"
   },
   "eslintConfig": {
     "extends": "react-app"
